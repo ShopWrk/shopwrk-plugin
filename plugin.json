@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "shopwrk",
+  "displayName": "ShopWrk",
+  "version": "1.0.0",
+  "description": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Run your whole shop from your AI assistant.",
+  "author": { "name": "ShopWrk", "email": "support@shopwrk.com", "url": "https://www.shopwrk.com" },
+  "homepage": "https://www.shopwrk.com/mcp",
+  "repository": "https://github.com/ShopWrk/shopwrk-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.shopwrk.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.shopwrk.com/legal/terms",
+  "keywords": ["window tint", "ppf", "ceramic coating", "wrap", "detailing", "auto shop", "crm", "scheduling", "invoicing"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ShopWrk",
+        "shortDescription": "Run your tint, PPF, coating, wrap or detailing shop.",
+        "longDescription": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Book and move jobs, build and send estimates and invoices, follow up on quotes and unpaid invoices, set up services and automations, and see how the shop is doing. For owners and admins on the Pro or Autopilot plan.",
+        "developerName": "ShopWrk",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.shopwrk.com",
+        "privacyPolicyURL": "https://www.shopwrk.com/legal/privacy",
+        "termsOfServiceURL": "https://www.shopwrk.com/legal/terms",
+        "defaultPrompt": [
+          "What's on the schedule tomorrow, and is anything double-booked?",
+          "Who got a quote this week but hasn't booked?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

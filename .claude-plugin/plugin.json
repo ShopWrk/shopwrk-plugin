@@ -1,0 +1,16 @@
+{
+  "name": "shopwrk",
+  "displayName": "ShopWrk",
+  "version": "1.0.0",
+  "description": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Run your whole shop from Claude.",
+  "author": { "name": "ShopWrk", "email": "support@shopwrk.com", "url": "https://www.shopwrk.com" },
+  "homepage": "https://www.shopwrk.com/mcp",
+  "repository": "https://github.com/ShopWrk/shopwrk-plugin",
+  "license": "MIT",
+  "keywords": ["window tint", "ppf", "ceramic coating", "wrap", "detailing", "auto shop", "crm", "scheduling", "invoicing"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.shopwrk.com/mcp",
+  "supportUrl": "https://www.shopwrk.com/mcp#privacy-and-support",
+  "privacyPolicyUrl": "https://www.shopwrk.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.shopwrk.com/legal/terms"
+}

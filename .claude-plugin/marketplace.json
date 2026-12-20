@@ -1,0 +1,17 @@
+{
+  "name": "shopwrk",
+  "owner": {
+    "name": "ShopWrk",
+    "email": "support@shopwrk.com"
+  },
+  "metadata": {
+    "description": "ShopWrk's plugin for Claude: the ShopWrk connector and guides to running a tint, PPF, coating, wrap or detailing shop in ShopWrk."
+  },
+  "plugins": [
+    {
+      "name": "shopwrk",
+      "source": "./",
+      "description": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Run your whole shop from Claude."
+    }
+  ]
+}

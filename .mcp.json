@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopwrk": {
+      "type": "http",
+      "url": "https://mcp.shopwrk.com/"
+    }
+  }
+}
