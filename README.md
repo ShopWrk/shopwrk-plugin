@@ -34,6 +34,12 @@ The plugin follows the [Agent Plugins](https://agent-plugins.org) standard (`plu
 
 Refunds stay in the ShopWrk app. The connector doesn't generate images or browse the web. Texts, emails and other changes happen as soon as your assistant makes them, so it shows you what it's about to send first.
 
+## What ShopWrk receives
+
+- **What you ask it to do.** Each request carries what that action needs, such as a customer's name or a job's new time, and goes to your own shop's account in ShopWrk.
+- **Usage records.** ShopWrk records which tools were called, by which account and AI app, how long they took and whether they worked. It doesn't record your conversation.
+- **Problem reports.** If a tool fails, your assistant can offer to report it. With your OK, `send_feedback` sends ShopWrk a short description of the fault, never your messages.
+
 ## Help
 
 Setup and support: [shopwrk.com/mcp](https://www.shopwrk.com/mcp) or support@shopwrk.com. Privacy: [shopwrk.com/legal/privacy](https://www.shopwrk.com/legal/privacy).
