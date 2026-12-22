@@ -3,7 +3,7 @@
   "owner": { "name": "ShopWrk", "email": "support@shopwrk.com" },
   "metadata": {
     "description": "ShopWrk's plugin: the ShopWrk connector and guides to running a tint, PPF, coating, wrap or detailing shop in ShopWrk.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
