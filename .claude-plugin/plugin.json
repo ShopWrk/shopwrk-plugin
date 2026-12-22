@@ -8,7 +8,7 @@
   "repository": "https://github.com/ShopWrk/shopwrk-plugin",
   "license": "MIT",
   "keywords": ["window tint", "ppf", "ceramic coating", "wrap", "detailing", "auto shop", "crm", "scheduling", "invoicing"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.shopwrk.com/mcp",
   "supportUrl": "https://www.shopwrk.com/mcp#privacy-and-support",
   "privacyPolicyUrl": "https://www.shopwrk.com/legal/privacy",

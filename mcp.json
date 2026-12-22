@@ -3,10 +3,7 @@
   "mcpServers": {
     "shopwrk": {
       "type": "streamable-http",
-      "url": "https://mcp.shopwrk.com/",
-      "extensions": {
-        "com.openai": { "auth": { "type": "oauth" } }
-      }
+      "url": "https://mcp.shopwrk.com/"
     }
   }
 }
