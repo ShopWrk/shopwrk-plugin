@@ -1,7 +1,7 @@
 {
   "name": "shopwrk",
   "displayName": "ShopWrk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Run your whole shop from Claude.",
   "author": { "name": "ShopWrk", "email": "support@shopwrk.com", "url": "https://www.shopwrk.com" },
   "homepage": "https://www.shopwrk.com/mcp",

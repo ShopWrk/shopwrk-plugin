@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "shopwrk",
   "displayName": "ShopWrk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "The AI platform for window tint, PPF, ceramic coating, wrap and detailing shops. Run your whole shop from your AI assistant.",
   "author": { "name": "ShopWrk", "email": "support@shopwrk.com", "url": "https://www.shopwrk.com" },
   "homepage": "https://www.shopwrk.com/mcp",
